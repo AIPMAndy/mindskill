@@ -1,0 +1,44 @@
+# Mindskill - 智能思维导图工具
+
+> AI版Xmind - 智能思维导图工具，结合先进AI技术，快速创建、扩展和优化思维导图
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/mindskill
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-10-29
+
+## 这是什么
+
+结合先进AI技术的智能思维导图工具，帮助用户快速创建、扩展和优化思维导图。
+bash
+cp .env.example .env.local
+
+
+## 内容目录
+
+- 功能特点
+- 多平台支持
+- 快速开始
+- 配置AI API
+- 使用说明
+- 构建桌面应用
+- 技术栈
+- License
+- 作者 / About the author
+
+## 关键事实
+
+- 名称：Mindskill - 智能思维导图工具
+- 类型：中文开源项目
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-10-29
+- 仓库：https://github.com/AIPMAndy/mindskill
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://github.com/AIPMAndy/mindskill/blob/main/llms.txt)
